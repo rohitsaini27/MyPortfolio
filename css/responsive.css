@@ -1,0 +1,192 @@
+/* ==========================================================================
+   RESPONSIVE DESIGN
+   Desktop, Laptop, Tablet & Mobile Breakpoints — Zero Horizontal Overflow
+   ========================================================================== */
+
+/* Laptop / Compact Desktop */
+@media (max-width: 1080px) {
+  .hero__grid {
+    grid-template-columns: 1.05fr 0.95fr;
+    gap: 2.5rem;
+  }
+
+  .float-card--top {
+    left: -0.75rem;
+  }
+
+  .float-card--bottom {
+    right: -0.75rem;
+  }
+
+  .achievements-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .skills-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .skill-group--frontend,
+  .skill-group--backend,
+  .skill-group--database,
+  .skill-group--cloud,
+  .skill-group--tools {
+    grid-column: span 1;
+  }
+
+  .skill-group--tools {
+    grid-column: span 2;
+  }
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+  .nav-links,
+  .nav-actions .btn {
+    display: none;
+  }
+
+  .nav-toggle {
+    display: inline-flex;
+  }
+
+  .hero {
+    min-height: auto;
+    padding: calc(var(--nav-height) + 2.5rem) 0 3.5rem;
+  }
+
+  .hero__grid {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+  }
+
+  .hero__visual {
+    order: -1;
+  }
+
+  .portrait-stage {
+    width: min(350px, 88vw);
+  }
+
+  .section-header--split {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+  }
+
+  .about-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .project-showcase,
+  .project-showcase--reverse {
+    grid-template-columns: 1fr;
+  }
+
+  .project-showcase--reverse .project-visual {
+    order: 0;
+  }
+
+  .education-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .navbar__inner {
+    padding: 0.45rem 0.6rem 0.45rem 1rem;
+  }
+
+  .hero__title {
+    font-size: clamp(2.15rem, 9.2vw, 2.75rem);
+  }
+
+  .hero__actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .hero__actions .btn {
+    width: 100%;
+  }
+
+  .float-card {
+    padding: 0.55rem 0.75rem;
+  }
+
+  .float-card--top {
+    top: 0.75rem;
+    left: -0.35rem;
+  }
+
+  .float-card--bottom {
+    bottom: 4.5rem;
+    right: -0.35rem;
+  }
+
+  .about-bento {
+    grid-template-columns: 1fr;
+  }
+
+  .timeline {
+    padding-left: 1.85rem;
+  }
+
+  .timeline-card__marker {
+    left: -1.85rem;
+    width: 20px;
+    height: 20px;
+    border-width: 3.5px;
+  }
+
+  .timeline::before {
+    left: 8px;
+  }
+
+  .timeline-card:hover {
+    transform: none;
+  }
+
+  .project-visual {
+    min-height: 260px;
+    padding: 0.9rem;
+  }
+
+  .mock-plans-grid,
+  .mock-kpi-row,
+  .mock-kanban,
+  .mock-iptv-channels {
+    grid-template-columns: 1fr;
+  }
+
+  .skills-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .skill-group--tools {
+    grid-column: span 1;
+  }
+
+  .achievements-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-channel {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .footer__inner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
